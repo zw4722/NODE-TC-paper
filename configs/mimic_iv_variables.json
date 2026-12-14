@@ -1,0 +1,5 @@
+[
+  "Potassium", "Sodium", "Creatinine", "Chloride", "BUN", "Bicarbonate", "Hemoglobin", "AnionGap",
+  "Platelet", "WBC", "HeartRate", "SpO2", "RespRate", "INR", "SBP", "DBP", "PTT", "Lactate",
+  "Lymphocytes", "AST", "ALT", "Bilirubin_Total", "pH", "Albumin"
+]

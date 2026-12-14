@@ -1,0 +1,16 @@
+[
+  {"name": "CEA", "english": "Carcinoembryonic antigen", "unit": "ng/mL"},
+  {"name": "CA242", "english": "Carbohydrate antigen 242", "unit": "U/mL"},
+  {"name": "CA125", "english": "Cancer antigen 125", "unit": "U/mL"},
+  {"name": "血清白蛋白", "english": "Serum albumin", "unit": "g/L"},
+  {"name": "总蛋白", "english": "Total protein", "unit": "g/L"},
+  {"name": "白球比", "english": "Albumin/globulin ratio", "unit": "ratio"},
+  {"name": "胆碱酯酶", "english": "Cholinesterase", "unit": "U/L"},
+  {"name": "红细胞平均体积", "english": "Mean corpuscular volume", "unit": "fL"},
+  {"name": "中性粒细胞绝对值", "english": "Absolute neutrophil count", "unit": "10^9/L"},
+  {"name": "前白蛋白", "english": "Prealbumin", "unit": "mg/L"},
+  {"name": "红细胞", "english": "Red blood cell count", "unit": "10^12/L"},
+  {"name": "乳酸脱氢酶", "english": "Lactate dehydrogenase", "unit": "U/L"},
+  {"name": "尿素", "english": "Urea", "unit": "mmol/L"},
+  {"name": "平均血小板体积", "english": "Mean platelet volume", "unit": "fL"}
+]

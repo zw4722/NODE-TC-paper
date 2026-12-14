@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "NODE-TC"
+type: software
+license: MIT
+version: 1.0.0
+authors:
+  - {family-names: Rong, given-names: Zhiwei}
+  - {family-names: Wang, given-names: Zekun}
+  - {family-names: Pan, given-names: Keyu}
+  - {family-names: Fu, given-names: Shanshan}
+  - {family-names: Wang, given-names: Lantao}
+  - {family-names: Liu, given-names: Lizhu}
+  - {family-names: He, given-names: Xinhe}
+  - {family-names: Li, given-names: Chunxia}
+  - {family-names: Zhang, given-names: Dafu}
+  - {family-names: Yang, given-names: Guangjun}
+  - {family-names: Cheng, given-names: Xianshuo}
+  - {family-names: Li, given-names: Zhenhui}
+  - {family-names: You, given-names: Dingyun}
+  - {family-names: Zhang, given-names: Tao}
+preferred-citation:
+  type: article
+  title: "Trajectory clustering of irregular and asynchronous multivariate longitudinal data using neural ordinary differential equations"
+  authors:
+    - {family-names: Rong, given-names: Zhiwei}
+    - {family-names: Wang, given-names: Zekun}
+    - {family-names: Pan, given-names: Keyu}
+    - {family-names: Fu, given-names: Shanshan}
+    - {family-names: Wang, given-names: Lantao}
+    - {family-names: Liu, given-names: Lizhu}
+    - {family-names: He, given-names: Xinhe}
+    - {family-names: Li, given-names: Chunxia}
+    - {family-names: Zhang, given-names: Dafu}
+    - {family-names: Yang, given-names: Guangjun}
+    - {family-names: Cheng, given-names: Xianshuo}
+    - {family-names: Li, given-names: Zhenhui}
+    - {family-names: You, given-names: Dingyun}
+    - {family-names: Zhang, given-names: Tao}

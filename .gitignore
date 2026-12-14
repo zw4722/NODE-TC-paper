@@ -1,0 +1,41 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+
+# Data (patient-level data are never committed) and all generated results
+data/
+results/
+
+# Model weights and binary outputs
+*.pt
+*.pth
+*.parquet
+*.npz
+*.png
+*.pdf
+*.svg
+*.duckdb
+*.sqlite
+*.sqlite3
+*.pkl
+*.joblib
+*.log
+
+# Local configuration and editors
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
